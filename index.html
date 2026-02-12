@@ -1,88 +1,132 @@
-Privacy Policy – Job Capture → Make
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Privacy Policy – Job Capture → Make</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.6;
+      margin: 40px auto;
+      max-width: 800px;
+      padding: 0 20px;
+      color: #222;
+    }
+    h1, h2 {
+      color: #111;
+    }
+    h1 {
+      margin-bottom: 0.2em;
+    }
+    .date {
+      color: #666;
+      font-size: 0.9em;
+      margin-bottom: 2em;
+    }
+    ul {
+      margin-left: 20px;
+    }
+    footer {
+      margin-top: 40px;
+      font-size: 0.9em;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
 
-Last updated: 12 February 2026
+  <h1>Privacy Policy</h1>
+  <div class="date">Last updated: 12 February 2026</div>
 
-1. Overview
+  <h2>1. Overview</h2>
+  <p>
+    Job Capture → Make is a Chrome extension that allows users to capture the visible content of a job listing page 
+    and send it to a user-configured automation workflow (for example, Make.com) for further processing.
+  </p>
+  <p>
+    The extension does not operate in the background and only activates when the user explicitly clicks the “Send” button.
+  </p>
 
-Job Capture → Make is a Chrome extension that allows users to capture the visible content of a job listing page and send it to a user-configured automation workflow (e.g., Make.com) for further processing.
+  <h2>2. Data Collected</h2>
+  <p>
+    When the user clicks “Send”, the extension captures the following information from the active browser tab:
+  </p>
+  <ul>
+    <li>The current page URL</li>
+    <li>The page title</li>
+    <li>The visible text content of the webpage</li>
+  </ul>
+  <p>
+    This information is referred to as “Website Content.” The extension does not automatically collect data without user action.
+  </p>
 
-This extension does not operate in the background and only activates when the user explicitly clicks the “Send” button.
+  <h2>3. How Data Is Used</h2>
+  <p>
+    Captured Website Content is transmitted via HTTPS to the Make webhook URL provided by the user.
+  </p>
+  <p>
+    Depending on the user’s automation configuration, this data may then be processed by third-party services such as:
+  </p>
+  <ul>
+    <li>Make.com</li>
+    <li>OpenAI</li>
+    <li>Google Sheets</li>
+  </ul>
+  <p>
+    The extension itself does not control or monitor how data is processed after it is transmitted to the user-configured endpoint.
+  </p>
 
-2. Data Collected
+  <h2>4. Data Stored Locally</h2>
+  <p>
+    The extension stores the Make webhook URL entered by the user using Chrome’s local storage.
+  </p>
+  <p>
+    This information is stored solely for user convenience and is not shared with third parties except when transmitting Website Content to the configured webhook.
+  </p>
 
-The extension accesses and transmits the following information when the user clicks “Send”:
+  <h2>5. Data Not Collected</h2>
+  <p>The extension does not collect or store:</p>
+  <ul>
+    <li>Personally identifiable information (unless present in the webpage content itself)</li>
+    <li>Authentication credentials</li>
+    <li>Financial information</li>
+    <li>Health information</li>
+    <li>Location data</li>
+    <li>Browsing history</li>
+    <li>Background activity or tracking data</li>
+  </ul>
+  <p>
+    The extension does not track users across websites.
+  </p>
 
-The current page URL
+  <h2>6. Data Sharing</h2>
+  <p>
+    The extension does not sell, rent, or monetize user data.
+  </p>
+  <p>
+    Data is transmitted only to the webhook endpoint explicitly configured by the user.
+  </p>
 
-The page title
+  <h2>7. User Control</h2>
+  <p>
+    Users can remove the extension at any time. Stored webhook data can be cleared by uninstalling the extension.
+    Website Content is only transmitted when the user chooses to click “Send.”
+  </p>
 
-The visible text content of the webpage
+  <h2>8. Contact</h2>
+  <p>
+    If you have questions about this Privacy Policy, please contact:
+  </p>
+  <p>
+    Audrey Giroud at New Path<br>
+    audreygiroudgm@gmail.com
+  </p>
 
-This information is collectively referred to as “Website Content.”
+  <footer>
+    © [Year] Job Capture → Make
+  </footer>
 
-The extension does not automatically collect any data without user action.
+</body>
+</html>
 
-3. How Data Is Used
-
-Captured Website Content is sent via HTTPS to the Make webhook URL provided by the user.
-
-Depending on the user’s automation configuration, this data may then be processed by third-party services such as:
-
-Make.com
-
-OpenAI
-
-Google Sheets
-
-The extension itself does not control, monitor, or store data once it is transmitted to the user-configured endpoint.
-
-4. Data Stored Locally
-
-The extension stores the following information locally in the user’s browser using Chrome storage:
-
-The Make webhook URL entered by the user
-
-This information is stored solely to improve user convenience and is not shared with any third party except when sending captured Website Content to the configured webhook.
-
-5. Data Not Collected
-
-The extension does not collect or store:
-
-Personally identifiable information (unless present in the webpage content itself)
-
-Authentication credentials
-
-Financial information
-
-Health information
-
-Location data
-
-Browsing history
-
-Background activity or tracking data
-
-The extension does not track users across websites.
-
-6. Data Sharing
-
-The extension does not sell, rent, or monetize user data.
-
-Data is transmitted only to the webhook endpoint explicitly configured by the user.
-
-7. User Control
-
-Users can:
-
-Remove the extension at any time
-
-Clear stored webhook data by uninstalling the extension
-
-Control what content is sent by choosing when to click “Send”
-
-8. Contact
-
-If you have questions about this Privacy Policy, please contact:
-
-Audrey Giroud at New Path
-audreygiroudgm@gmail.com
